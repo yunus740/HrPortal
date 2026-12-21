@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+    <PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" Version="8.0.11" />
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\HrPortal.Services\HrPortal.Services.csproj" />
+    <ProjectReference Include="..\HrPortal.DataAccess\HrPortal.DataAccess.csproj" />
+    <ProjectReference Include="..\HrPortal.Data\HrPortal.Data.csproj" />
+    <ProjectReference Include="..\HrPortal.Common\HrPortal.Common.csproj" />
+  </ItemGroup>
+
+</Project>
