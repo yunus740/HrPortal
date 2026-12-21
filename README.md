@@ -1,7 +1,6 @@
 # İK Portal
 
 Çalışan, izin ve ek ödeme işlerini yöneten bir insan kaynakları web uygulaması.
-Web tasarımı dersi projesi olarak hazırlanmıştır.
 
 ## Özellikler
 
